@@ -1,0 +1,6 @@
+transaction_id,date,amount,status
+T101,2026-05-10,5000.50, Success 
+T102,10-05-2026,2400,pending
+T103,2026/05/11,invalid,success
+T104,2026-05-11,12500.75,Failed
+T105,,3000,Success
